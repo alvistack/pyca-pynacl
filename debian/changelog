@@ -1,0 +1,5 @@
+python-pynacl (100:1.6.2-1) UNRELEASED; urgency=medium
+
+  * https://github.com/pyca/pynacl/releases/tag/1.6.2
+
+ -- Wong Hoi Sing Edison <hswong3i@pantarei-design.com>  Fri, 02 Jan 2026 08:46:26 +0800
